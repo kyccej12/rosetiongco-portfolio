@@ -64,8 +64,21 @@ function Navigation({parentToChild, modeChange}: any) {
       <List>
         {navItems.map((item) => (
           <ListItem key={item[0]} disablePadding>
-            <ListItemButton sx={{ textAlign: 'center' }} onClick={() => scrollToSection(item[1])}>
-              <ListItemText primary={item[0]} />
+            <ListItemButton
+              sx={{ textAlign: "center" }}
+              onClick={() => scrollToSection(item[1])}
+            >
+              <ListItemText
+                primary={item[0].toUpperCase()}
+                primaryTypographyProps={{
+                  sx: {
+                    fontFamily: "Inter, sans-serif",
+                    fontSize: "14px",
+                    fontWeight: 500,
+                    letterSpacing: "0.08em",
+                  },
+                }}
+              />
             </ListItemButton>
           </ListItem>
         ))}
@@ -94,9 +107,21 @@ function Navigation({parentToChild, modeChange}: any) {
           )}
           <Box sx={{ display: { xs: 'none', sm: 'block' } }}>
             {navItems.map((item) => (
-              <Button key={item[0]} onClick={() => scrollToSection(item[1])} sx={{ color: '#fff' }}>
-                {item[0]}
-              </Button>
+              <Button
+                  key={item[0]}
+                  onClick={() => scrollToSection(item[1])}
+                  sx={{
+                    color: "#fff",
+                    fontFamily: "Inter, sans-serif",
+                    fontSize: "15px",
+                    fontWeight: 500,
+                    letterSpacing: "0.08em",
+                    textTransform: "uppercase !important",
+                    mx: 1,
+                  }}
+                  >
+                  {item[0]}
+                </Button>
             ))}
           </Box>
         </Toolbar>

@@ -17,7 +17,7 @@ function Main() {
             <a href="https://github.com/yujisatojr" target="_blank" rel="noreferrer"><GitHubIcon/></a>
             <a href="https://www.linkedin.com/in/yujisato/" target="_blank" rel="noreferrer"><LinkedInIcon/></a>
           </div>
-          <h1>Rosemarie S. Tiongco</h1>
+          <h1>Rosemarie Tiongco</h1>
           <p>Technical Virtual Assistant (Tech VA)</p>
 
           <div className="mobile_social_icons">
